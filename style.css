@@ -1,0 +1,63 @@
+body {
+  height: 2000px;
+  margin: 0;
+}
+
+.btns {
+  margin-left: 15%;
+  padding: 5px;
+}
+
+.fruits-list {
+  margin-left: 15%;
+  padding: 5px;
+}
+
+.image {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  border: 1px solid #ccc;
+}
+
+.fruits-item {
+  height: 500px;
+  margin: 150px 0;
+}
+
+.sidebar {
+  background-color: black;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 15%;
+}
+
+.sidebar__list {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 0;
+}
+
+.sidebar__item {
+  text-decoration: none;
+  text-align: center;
+}
+
+.js-section {
+  margin-left: 15%;
+  padding: 5px;
+  height: 500px;
+}
+
+.image-js {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  border: 1px solid gray;
+}
+
+.active {
+  color: white;
+}
